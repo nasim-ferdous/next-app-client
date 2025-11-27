@@ -42,9 +42,6 @@ export default function ManageProduct() {
             <h3 className="font-semibold">{p.title}</h3>
             <p className="text-sm line-clamp-2">{p.short}</p>
             <div className="flex gap-2 mt-3">
-              <a href={`/items/${p._id}`} className="btn btn-sm">
-                View
-              </a>
               <button
                 onClick={() => del(p._id)}
                 className="btn btn-sm btn-error"

@@ -4,7 +4,7 @@ export default function ProductCard({ product }) {
   return (
     <div className="border rounded p-3 hover:shadow transition">
       <img
-        src={product.image || "/placeholder.png"}
+        src={product?.image || "/placeholder.png"}
         alt={product.title}
         className="h-40 w-full object-cover rounded"
       />

@@ -9,9 +9,7 @@ export default function Products() {
 
   useEffect(() => {
     axios
-      .get(`${process.env.NEXT_PUBLIC_API_BASE}/products`, {
-        cache: "no-store",
-      })
+      .get(`${process.env.NEXT_PUBLIC_API_BASE}/products`)
       .then((r) => setProducts(r.data))
       .catch(console.error);
   }, []);

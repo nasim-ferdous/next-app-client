@@ -7,9 +7,7 @@ export default function Home() {
       {/* Hero */}
       <section className="min-h-[50vh] flex flex-col justify-center">
         <h1 className="text-4xl font-bold">Manage Products Easily</h1>
-        <p className="mt-3 text-lg">
-          Simple demo with NextAuth and protected pages.
-        </p>
+        <p className="mt-3 text-lg">Buy Product easily</p>
         <div className="mt-6 flex gap-4">
           <Link href="/products" className="btn">
             Browse Products
@@ -24,9 +22,9 @@ export default function Home() {
       <section>
         <h2 className="text-2xl font-semibold">Features</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
-          <div className="p-4 border rounded">Auth with Google</div>
-          <div className="p-4 border rounded">Protected pages</div>
-          <div className="p-4 border rounded">Responsive UI</div>
+          <div className="p-4 border rounded">Buy Any product</div>
+          <div className="p-4 border rounded">Add any Product</div>
+          <div className="p-4 border rounded">Manage Your Product</div>
         </div>
       </section>
 
@@ -34,18 +32,18 @@ export default function Home() {
       <section>
         <h2 className="text-2xl font-semibold">Popular Items</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
-          <div className="border p-3 rounded">Item A</div>
-          <div className="border p-3 rounded">Item B</div>
-          <div className="border p-3 rounded">Item C</div>
+          <div className="border p-3 rounded">Iphone</div>
+          <div className="border p-3 rounded">
+            Wireless Bluetooth Headphones
+          </div>
+          <div className="border p-3 rounded">Smart Fitness Watch</div>
         </div>
       </section>
 
       {/* Testimonials */}
       <section>
         <h2 className="text-2xl font-semibold">Testimonials</h2>
-        <p className="mt-2 text-sm text-gray-600">
-          “Great small app for demos.”
-        </p>
+        <p className="mt-2 text-sm text-gray-600">“Great small products”</p>
       </section>
 
       {/* CTA banner */}
